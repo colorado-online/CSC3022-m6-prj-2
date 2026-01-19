@@ -1,10 +1,10 @@
--- Filename: m6_prj_2.sql
+-- Filename: m6_prj_3.sql
 -- Author: Colorado Online
 -- Student Name: [Enter your full name here]
 
-CREATE DATABASE m6prj2db;
+CREATE DATABASE m6prj3db;
 
-use m6prj2db
+use m6prj3db
 
 CREATE TABLE Clients (
     Email VARCHAR(100) NOT NULL PRIMARY KEY,
@@ -131,7 +131,7 @@ CREATE TABLE Users (
 -- WHERE Id = 'sally';
 
 CREATE USER 'tax_reader'@'%' IDENTIFIED BY '024680';
-GRANT SELECT ON m6prj2db.* TO 'tax_reader'@'%';
+GRANT SELECT ON m6prj3db.* TO 'tax_reader'@'%';
 
 CREATE USER 'tax_writer'@'%' IDENTIFIED BY '135791';
-GRANT ALL ON m6prj2db.* TO 'tax_writer'@'%';
+GRANT ALL ON m6prj3db.* TO 'tax_writer'@'%';
